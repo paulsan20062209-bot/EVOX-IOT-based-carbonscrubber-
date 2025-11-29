@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EVOX – Smart IoT Air Quality Solution</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(15, 23, 42, 0.95);
+      border-bottom: 1px solid #1f2937;
+    }
+    .nav {
+      max-width: 1100px; margin: auto;
+      display: flex; justify-content: space-between;
+      align-items: center; padding: 0.75rem 1rem;
+    }
+    .logo { font-weight: 700; letter-spacing: 1px; color: #38bdf8; }
+    .nav-links a {
+      margin-left: 1rem; font-size: 0.9rem;
+      cursor: pointer; opacity: 0.85;
+    }
+    .nav-links a:hover { opacity: 1; }
+    .container { max-width: 1100px; margin: auto; padding: 1.5rem 1rem 3rem; }
+    section { padding: 2.5rem 0; }
+
+    /* HERO */
+    #hero {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem; align-items: center;
+    }
+    #hero h1 { font-size: 2.1rem; margin-bottom: 0.8rem; }
+    #hero p { color: #9ca3af; margin-bottom: 1rem; }
+    .badge {
+      display: inline-block; font-size: 0.7rem;
+      padding: 0.2rem 0.6rem; border-radius: 999px;
+      border: 1px solid #38bdf8; margin-bottom: 0.6rem; color: #bae6fd;
+    }
+    .btn {
+      display: inline-block; padding: 0.6rem 1.4rem;
+      border-radius: 999px; border: none;
+      cursor: pointer; font-size: 0.9rem;
+      margin-right: 0.5rem;
+    }
+    .btn-primary { background: #38bdf8; color: #0f172a; font-weight: 600; }
+
+    .mockup {
+      background: radial-gradient(circle at top left, #38bdf8 0, #0f172a 55%);
+      border-radius: 1.5rem; padding: 1.5rem; border: 1px solid #1f2937;
+    }
+
+    /* VIDEO */
+    .video-wrapper {
+      position: relative; padding-bottom: 56.25%;
+      height: 0; overflow: hidden;
+      border-radius: 0.8rem;
+      border: 1px solid #1f2937;
+      background: #020617;
+    }
+    .video-wrapper iframe {
+      position: absolute; top: 0; left: 0;
+      width: 100%; height: 100%;
+      border: 0;
+    }
+
+    footer {
+      border-top: 1px solid #1f2937;
+      text-align: center; padding: 1rem;
+      font-size: 0.8rem; color: #6b7280;
+    }
+    /* Monitoring Grid */
+.monitor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.monitor-card {
+  background: #020617;
+  border: 1px solid #1f2937;
+  padding: 1rem;
+  border-radius: 0.8rem;
+  text-align: center;
+}
+
+.monitor-card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #38bdf8;
+}
+
+.monitor-value {
+  font-size: 2rem;
+  margin: 0.4rem 0;
+  font-weight: bold;
+  color: #e5e7eb;
+}
+
+.monitor-label {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">EVOX</div>
+    <nav class="nav-links">
+      <a data-scroll="#hero">Home</a>
+      <a data-scroll="#about">About</a>
+      <a data-scroll="#features">Features</a>
+      <a data-scroll="#video">Demo</a>
+      <a data-scroll="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- HERO -->
+  <section id="hero">
+    <div>
+      <div class="badge">IoT • Clean Air • Sustainability</div>
+      <h1>Smart Carbon Scrubber for Cleaner Everyday Air.</h1>
+      <p>EVOX is an IoT-based device that monitors and reduces harmful emissions in real time.</p>
+
+      <!-- CONTACT BUTTON ADDED -->
+      <button class="btn btn-primary"
+              onclick="window.location.href='mailto:paulsan20062209@gmail.com'">
+        📩 Contact Us
+      </button>
+    </div>
+
+    <div class="mockup">
+      <h3>EVOX Dashboard</h3>
+      <p style="font-size:0.85rem;color:#cbd5f5;">
+        Monitor CO, CO₂, AQI & filter health in realtime.
+      </p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 class="section-title">What is EVOX?</h2>
+    <p class="section-sub">
+      A compact IoT-powered carbon scrubber that cleans air & sends live data to your phone.
+    </p>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <h2 class="section-title">Key Features</h2>
+    <p class="section-sub">Designed for homes, workshops & small spaces.</p>
+  </section>
+
+  <!-- VIDEO SECTION -->
+  <section id="video">
+    <h2 class="section-title">Product Demo Video</h2>
+    <p class="section-sub">Watch how EVOX works in real life.</p>
+
+    <div class="video-wrapper">
+      <iframe src="https://drive.google.com/file/d/1TLvtgRRW7KL5INMrzV1mvCjI7S9ARjKL/preview"
+              allow="autoplay"></iframe>
+    </div>
+  </section>
+  <!-- MONITORING SECTION -->
+<section id="monitor">
+  <h2 class="section-title">Live Air Monitoring</h2>
+  <p class="section-sub">
+    EVOX continuously monitors your air quality and updates the dashboard in real time.
+  </p>
+
+  <div class="monitor-grid">
+    <div class="monitor-card">
+      <h3>AQI</h3>
+      <div class="monitor-value">047</div>
+      <p class="monitor-label">Air Quality Index</p>
+    </div>
+
+    <div class="monitor-card">
+      <h3>CO Level</h3>
+      <div class="monitor-value">5 ppm</div>
+      <p class="monitor-label">Carbon Monoxide</p>
+    </div>
+
+    <div class="monitor-card">
+      <h3>CO₂ Level</h3>
+      <div class="monitor-value">612 ppm</div>
+      <p class="monitor-label">Carbon Dioxide</p>
+    </div>
+
+    <div class="monitor-card">
+      <h3>Temperature</h3>
+      <div class="monitor-value">29°C</div>
+      <p class="monitor-label">Room Temperature</p>
+    </div>
+
+    <div class="monitor-card">
+      <h3>Filter Health</h3>
+      <div class="monitor-value">92%</div>
+      <p class="monitor-label">Filter Condition</p>
+    </div>
+  </div>
+</section>
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 class="section-title">Contact & Purchase</h2>
+    <p class="section-sub">Reach out to purchase or ask questions.</p>
+
+    <div style="font-size:1rem; margin-bottom:1.2rem;">
+      <p><strong>Email:</strong>
+        <a href="mailto:paulsan20062209@gmail.com" style="color:#38bdf8;">
+          paulsan20062209@gmail.com
+        </a>
+      </p>
+
+      <p><strong>Phone / WhatsApp:</strong>
+        <a href="tel:+917530097021" style="color:#38bdf8;">
+          +91 75300 97021
+        </a>
+      </p>
+
+      <p><strong>Location:</strong> Chennai, India</p>
+    </div>
+
+    <button class="btn btn-primary"
+            onclick="window.location.href='mailto:paulsan20062209@gmail.com'">
+      📩 Contact / Purchase Now
+    </button>
+  </section>
+
+</div>
+
+<footer>
+  © <span id="year"></span> EVOX • Chennai, India
+</footer>
+
+<script>
+  // Smooth scrolling
+  document.querySelectorAll("[data-scroll]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      const target = document.querySelector(this.getAttribute("data-scroll"));
+      if (target) {
+        window.scrollTo({ top: target.offsetTop - 70, behavior: "smooth" });
+      }
+    });
+  });
+
+  // Footer year
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
